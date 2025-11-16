@@ -1,0 +1,2 @@
+# CM-Minor
+Minor Project
